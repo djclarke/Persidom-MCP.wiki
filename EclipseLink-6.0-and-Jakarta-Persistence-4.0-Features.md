@@ -1,4 +1,4 @@
-*A running list of capabilities that are new in EclipseLink 6.0 (master) and Jakarta Persistence 4.0, which EclipseLink MCP could use or which could set it apart. Bug fixes, and standard APIs for things EclipseLink or the MCP could already do, are left out. Started 1 December 2026. Baseline for "new": EclipseLink 5.0.x and Jakarta Persistence 3.2. EclipseLink MCP builds on EclipseLink 5.0.2 today.*
+*A running list of capabilities that are new in EclipseLink 6.0 (master) and Jakarta Persistence 4.0, which Persidom MCP could use or which could set it apart. Bug fixes, and standard APIs for things EclipseLink or the MCP could already do, are left out. Started 1 December 2026. Baseline for "new": EclipseLink 5.0.x and Jakarta Persistence 3.2. Persidom MCP builds on EclipseLink 5.0.2 today.*
 
 ## Summary
 
@@ -6,7 +6,7 @@ Six capabilities are new and useful to the MCP. **EntityAgent** is a stateless, 
 
 These are standard Jakarta Persistence features, so Hibernate will get them too. Their value is that they make the EclipseLink-only features in the [Differentiation Roadmap](https://docs.google.com/document/d/1C5heShQGq43RTqjc_EW1xvVGALlSRH5hQOnJcfVY05Q) (private Google Doc) (multitenancy, history and as-of reads, additional criteria, field locking) simpler and safer to build. None of them is Oracle-specific, and all work on PostgreSQL and H2.
 
-Two cautions. Jakarta Persistence 4.0 is still at milestone 8 and EclipseLink implements the draft API, so names can change before release. EclipseLink MCP models its entities as dynamic entities from ORM XML, so a feature counts only if it has an ORM XML element or a programmatic API; annotation-only features are listed under "Not useful for the MCP".
+Two cautions. Jakarta Persistence 4.0 is still at milestone 8 and EclipseLink implements the draft API, so names can change before release. Persidom MCP models its entities as dynamic entities from ORM XML, so a feature counts only if it has an ORM XML element or a programmatic API; annotation-only features are listed under "Not useful for the MCP".
 
 ## How to add a feature
 
@@ -147,7 +147,7 @@ Add only capabilities that are new, not bug fixes or standard versions of existi
 
 - Jakarta Persistence API 4.0.0-M8 sources on Maven Central, compared class by class and by @since 4.0 tags with 3.2.0. EclipseLink 6.0.0-M1 was built against 4.0.0-M7; master builds against 4.0.0-SNAPSHOT.
 - EclipseLink master history from [2436d6edd0](https://github.com/djclarke/eclipselink/commit/2436d6edd0) "Start with 6.0" (23 August 2026) to [8cacd93b0b](https://github.com/djclarke/eclipselink/commit/8cacd93b0b) (30 November 2026), orm_4_0.xsd compared with orm_3_2.xsd, and docs/entity-agent.md.
-- EclipseLink MCP repository: docs/roadmap.md and the current runtime (ModelRuntime, ToolService, NamedWrite).
+- Persidom MCP repository: design/roadmap.md and the current runtime (ModelRuntime, ToolService, NamedWrite).
 
 ## Change log
 
